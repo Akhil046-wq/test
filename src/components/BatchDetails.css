@@ -1,0 +1,326 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600&family=Inter:wght@400&display=swap');
+
+/* ===== MOBILE-FIRST BATCH PAGE ===== */
+
+.batch-page-bg {
+    background-color: #000;
+    color: #fff;
+    min-height: 100vh;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+.batch-main-container {
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 90px 16px 60px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.batch-header-text {
+    color: #FFF;
+    text-align: center;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 24px;
+    font-weight: 500;
+    letter-spacing: 0.48px;
+    text-transform: uppercase;
+    margin-bottom: 30px;
+}
+
+/* ===== MOBILE GRID (SINGLE COLUMN) ===== */
+
+.batch-members-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    width: 100%;
+}
+
+.batch-member-card {
+    background: #1a1a1a;
+    border-radius: 8px;
+    padding: 16px 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+    border: 1px solid transparent;
+}
+
+.batch-member-card:hover {
+    transform: translateY(-3px);
+    border-color: #3490eb;
+}
+
+.batch-profile-circle {
+    width: 80px;
+    height: 80px;
+    background: #D9D9D9;
+    border-radius: 50%;
+    margin-bottom: 10px;
+    overflow: hidden;
+}
+
+.batch-profile-circle img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.batch-placeholder-circle {
+    width: 100%;
+    height: 100%;
+    background: #333;
+}
+
+.batch-member-name {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+    text-align: center;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.batch-member-role {
+    font-family: 'Inter', sans-serif;
+    font-size: 11px;
+    color: #d1d1d1;
+    text-align: center;
+    font-weight: 400;
+    line-height: 1.3;
+}
+
+.batch-linkedin-link {
+    margin-top: 8px;
+    display: flex;
+    justify-content: center;
+    transition: transform 0.2s ease;
+}
+
+.batch-linkedin-link:hover {
+    transform: scale(1.1);
+}
+
+.batch-linkedin-icon {
+    width: 24px;
+    height: 24px;
+    filter: brightness(0.9);
+}
+
+.no-batch-data p {
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    letter-spacing: 1px;
+    opacity: 0.7;
+    text-align: center;
+}
+
+/* ===== TABLET STYLES (MIN-WIDTH 600PX) ===== */
+
+@media (min-width: 600px) {
+    .batch-main-container {
+        padding: 100px 20px 70px;
+    }
+
+    .batch-header-text {
+        font-size: 28px;
+        letter-spacing: 0.56px;
+        margin-bottom: 35px;
+    }
+
+    .batch-members-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 14px;
+    }
+
+    .batch-member-card {
+        padding: 18px 14px;
+    }
+
+    .batch-profile-circle {
+        width: 90px;
+        height: 90px;
+        margin-bottom: 12px;
+    }
+
+    .batch-member-name {
+        font-size: 13px;
+        margin-bottom: 7px;
+    }
+
+    .batch-member-role {
+        font-size: 12px;
+    }
+
+    .batch-linkedin-icon {
+        width: 26px;
+        height: 26px;
+    }
+}
+
+/* ===== MEDIUM SCREENS (MIN-WIDTH 768PX) ===== */
+
+@media (min-width: 768px) {
+    .batch-main-container {
+        padding: 110px 28px 80px;
+    }
+
+    .batch-header-text {
+        font-size: 32px;
+        letter-spacing: 0.64px;
+        margin-bottom: 40px;
+    }
+
+    .batch-members-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 16px;
+    }
+
+    .batch-member-card {
+        padding: 20px 14px;
+    }
+
+    .batch-profile-circle {
+        width: 95px;
+        height: 95px;
+    }
+
+    .batch-member-name {
+        font-size: 14px;
+    }
+
+    .batch-member-role {
+        font-size: 12px;
+    }
+
+    .batch-linkedin-icon {
+        width: 28px;
+        height: 28px;
+    }
+}
+
+/* ===== MEDIUM-LARGE SCREENS (MIN-WIDTH 1100PX) ===== */
+
+@media (min-width: 1100px) {
+    .batch-members-grid {
+        grid-template-columns: repeat(6, 1fr);
+    }
+}
+
+/* ===== LARGE SCREENS (MIN-WIDTH 1400PX) ===== */
+
+@media (min-width: 1400px) {
+    .batch-main-container {
+        max-width: 1600px;
+        padding: 147px 40px 100px;
+    }
+
+    .batch-header-text {
+        color: #FFF;
+        text-align: center;
+        font-family: 'Montserrat', sans-serif;
+        font-size: 36px;
+        font-weight: 500;
+        letter-spacing: 0.72px;
+        text-transform: uppercase;
+        margin-bottom: 64px;
+    }
+
+    /* 8 Card per row setup */
+    .batch-members-grid {
+        display: grid;
+        grid-template-columns: repeat(8, 1fr);
+        gap: 20px;
+        width: 100%;
+    }
+
+    .batch-member-card {
+        background: #1a1a1a;
+        border-radius: 12px;
+        padding: 24px 15px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        transition: transform 0.3s ease, border-color 0.3s ease;
+        border: 1px solid transparent;
+    }
+
+    .batch-member-card:hover {
+        transform: translateY(-5px);
+        border-color: #3490eb;
+    }
+
+    .batch-profile-circle {
+        width: 100px;
+        height: 100px;
+        background: #D9D9D9;
+        border-radius: 50%;
+        margin-bottom: 15px;
+        overflow: hidden;
+    }
+
+    .batch-profile-circle img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .batch-placeholder-circle {
+        width: 100%;
+        height: 100%;
+        background: #333;
+    }
+
+    .batch-member-name {
+        font-size: 14px;
+        font-weight: 700;
+        text-transform: uppercase;
+        margin-bottom: 8px;
+        text-align: center;
+        font-family: 'Montserrat', sans-serif;
+    }
+
+    .batch-member-role {
+        font-family: 'Inter', sans-serif;
+        font-size: 12px;
+        color: #d1d1d1;
+        text-align: center;
+        font-weight: 400;
+        line-height: 1.4;
+    }
+
+    .batch-linkedin-link {
+        margin-top: 10px;
+        display: flex;
+        justify-content: center;
+        transition: transform 0.2s ease;
+    }
+
+    .batch-linkedin-link:hover {
+        transform: scale(1.1);
+    }
+
+    .batch-linkedin-icon {
+        width: 30px;
+        height: 30px;
+        filter: brightness(0.9);
+    }
+
+    .no-batch-data p {
+        font-family: 'Inter', sans-serif;
+        font-size: 20px;
+        font-weight: 400;
+        line-height: 34px;
+        letter-spacing: 1.6px;
+        opacity: 0.7;
+        text-align: center;
+    }
+}

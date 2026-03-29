@@ -1,0 +1,191 @@
+/* ===== MOBILE-FIRST CAROUSEL ===== */
+
+.carousel-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #000;
+  padding: 16px;
+}
+
+.ultimate-carousel {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  height: 250px;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+  background: lightgray;
+}
+
+.slides-container {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.slides-wrapper {
+  display: flex;
+  height: 100%;
+  transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.slide {
+  min-width: 100%;
+  height: 100%;
+  background-position: 50% 50%;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+/* ===== NAVIGATION BUTTONS (MOBILE FIRST) ===== */
+
+.nav-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 32px;
+  height: 32px;
+  background: rgba(0, 0, 0, 0.7);
+  border: none;
+  border-radius: 50%;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 10;
+  transition: background 0.3s;
+}
+
+.nav-btn:hover {
+  background: rgba(0, 0, 0, 0.9);
+}
+
+.nav-btn.prev {
+  left: 12px;
+}
+
+.nav-btn.next {
+  right: 12px;
+}
+
+.chevron {
+  font-size: 18px;
+  line-height: 1;
+  margin-bottom: 2px;
+}
+
+/* ===== DOTS OVERLAY (MOBILE FIRST) ===== */
+
+.dots-overlay {
+  position: absolute;
+  bottom: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 8px;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 6px 12px;
+  border-radius: 20px;
+  z-index: 10;
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.4);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.dot.active {
+  background: #fff;
+  transform: scale(1.2);
+}
+
+/* ===== TABLET BREAKPOINT ===== */
+
+@media (min-width: 600px) {
+  .carousel-container {
+    padding: 20px;
+  }
+
+  .ultimate-carousel {
+    height: 350px;
+  }
+
+  .nav-btn {
+    width: 36px;
+    height: 36px;
+  }
+
+  .nav-btn.prev {
+    left: 16px;
+  }
+
+  .nav-btn.next {
+    right: 16px;
+  }
+
+  .chevron {
+    font-size: 20px;
+  }
+
+  .dots-overlay {
+    bottom: 20px;
+    gap: 9px;
+    padding: 7px 14px;
+  }
+
+  .dot {
+    width: 7px;
+    height: 7px;
+  }
+}
+
+/* ===== DESKTOP BREAKPOINT ===== */
+
+@media (min-width: 1024px) {
+  .carousel-container {
+    padding: 24px;
+  }
+
+  .ultimate-carousel {
+    width: 900px;
+    max-width: 90vw;
+    height: 500px;
+  }
+
+  .nav-btn {
+    width: 40px;
+    height: 40px;
+  }
+
+  .nav-btn.prev {
+    left: 20px;
+  }
+
+  .nav-btn.next {
+    right: 20px;
+  }
+
+  .chevron {
+    font-size: 24px;
+    margin-bottom: 4px;
+  }
+
+  .dots-overlay {
+    bottom: 25px;
+    gap: 10px;
+    padding: 8px 15px;
+  }
+
+  .dot {
+    width: 8px;
+    height: 8px;
+  }
+}

@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AeroNITK — Official Aeromodelling Club of NITK Surathkal</title>
+
+  <!-- Advanced SEO -->
+  <meta name="description"
+    content="Aero NITK is the official Aeromodelling and Aviation-focused student team of NITK Surathkal. We Design, Analyze, and Build RC Planes, UAVs, and Autonomous Drones." />
+
+  <!-- Content Security Policy (Basic) -->
+  <meta http-equiv="Content-Security-Policy"
+    content="default-src 'self'; 
+             script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com; 
+             style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; 
+             font-src 'self' https://fonts.gstatic.com; 
+             img-src 'self' data: https://www.google-analytics.com; 
+             connect-src 'self' https://firestore.googleapis.com https://*.googleapis.com https://*.firebaseio.com https://www.google-analytics.com https://api.emailjs.com;">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:title" content="Aero NITK — Wings of Teamwork" />
+  <meta property="og:description"
+    content="Official Aeromodelling Club of NITK Surathkal. Designing, analyzing, and building RC planes, UAVs, and autonomous drones." />
+  <meta property="og:image" content="https://aeronitk.in/Aero_NITK_logo.png" />
+  <meta property="og:url" content="https://aeronitk.in" />
+  <meta property="og:type" content="website" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Aero NITK — Official Aeromodelling Club" />
+  <meta name="twitter:description" content="Design, Build, Fly. The official Aeromodelling team of NITK Surathkal." />
+  <meta name="twitter:image" content="https://aeronitk.in/Aero_NITK_logo.png" />
+  <meta name="twitter:site" content="@AeroNITK" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="/Aero_NITK_logo.png" />
+
+  <!-- PWA -->
+  <link rel="manifest" href="/manifest.json" />
+  <meta name="theme-color" content="#2983e6" />
+
+  <!-- Performance Optimization: Preconnect and DNS Prefetch -->
+  <link rel="preconnect" href="https://firestore.googleapis.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="dns-prefetch" href="https://api.emailjs.com">
+  <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+  <link rel="dns-prefetch" href="https://www.google-analytics.com">
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Aero NITK",
+      "url": "https://aeronitk.in",
+      "logo": "https://aeronitk.in/Aero_NITK_logo.png",
+      "sameAs": [
+        "https://www.instagram.com/aeronitk/",
+        "https://www.linkedin.com/company/aero-nitk",
+        "https://www.youtube.com/@AeroNITK"
+      ]
+    }
+  </script>
+
+  <!-- Google Analytics 4 (GA4) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JFHQQG3DN2"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-JFHQQG3DN2');
+  </script>
+</head>
+
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+
+</html>
